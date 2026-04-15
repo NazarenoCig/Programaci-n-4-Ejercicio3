@@ -10,17 +10,15 @@ import com.programacion4.unidad4ej6.feature.insumo.models.Insumo;
 
 @Service
 @AllArgsConstructor
-public class InsumoRecoveryService {
+public class InsumoRecoveryService  implements IInsumoRecoveryService{  //ERROR N14
     
     private final IInsumoFindDeletedByIdService insumoFindDeletedByIdService;
 
     private final IInsumoRepository insumoRepository;
 
+    @Override
     public void recoveryInsumo(Long id) {
-        Insumo insumo = insumoFindDeletedByIdService.findByIdAndActivoFalse(id);
-
-        insumo.changeStatus();
         
-        insumoRepository.save(insumo);
     }
 }
+    private final IInsumoRecoveryService insumoRecoveryService;

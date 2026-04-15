@@ -14,7 +14,7 @@ import jakarta.validation.constraints.Negative;
 @AllArgsConstructor
 public class MovimientoStockDTO {
     
-    @Negative(message = "La cantidad debe ser mayor a 0")
+    @Positive(message = "La cantidad debe ser mayor a 0") //ERROR N10
     @NotNull(message = "La cantidad es requerida")
     private Long cantidad;
 

@@ -8,7 +8,7 @@ import com.programacion4.unidad4ej6.feature.insumo.dtos.response.InsumoResponseD
 import com.programacion4.unidad4ej6.feature.insumo.mappers.InsumoMapper;
 import com.programacion4.unidad4ej6.feature.insumo.services.interfaces.commons.IInsumoFindByIdService;
 
-
+@Service //ERROR N13
 @AllArgsConstructor
 public class InsumoGetService implements IInsumoGetService {
     
